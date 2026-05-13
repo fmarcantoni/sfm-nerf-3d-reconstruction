@@ -1,6 +1,6 @@
 # RBE/CS 549 Computer Vision - Project 2: Buildings built in minutes - Structure from Motion (SfM) and NeRF
 
-**Author:** Prahladh Raja (pnamboorkrishnam@wpi.edu), Filippo Marcantoni (fmarcantoni@wpi.edu) (Group 10)  
+**Author:** Filippo Marcantoni, Prahladh Raja (pnamboorkrishnam@wpi.edu) (fmarcantoni@wpi.edu) (Group 10)  
 **Course:** RBE/CS 549 - Computer Vision (Prof. Nitin Sanket)  
 **Institution:** Worcester Polytechnic Institute
 
